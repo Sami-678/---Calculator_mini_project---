@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.center{
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+}
+.Container{
+    /* background-color: aqua; */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+  
+}
+h1{
+    /* background-color: aqua; */
+    font-size: 45px;
+    width: 50%;
+    margin-left: 330px;
+    border-radius: 20px;
+}
+h1:hover{
+    background-color: rgb(151, 167, 250);
+    color:white;
+}
+.m-auto{
+    margin: auto;
+}
+
+button{
+    padding: 20px;
+    width: 58px;
+    margin: 0 3px;
+    border:1px solid black;
+    border-radius: 9px;
+    cursor: pointer;
+}
+/* .btn #c{
+    background-color: rgb(251, 86, 105);
+} */
+button:hover{
+    color: aliceblue;
+    background-color: rgb(114, 137, 251);
+}
+.row{
+    margin: 8px 0;
+    width: 82vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.row input{
+    margin: 0;
+    font-size: 20px;
+    padding:  10px 2px;
+    border: 1px solid black;
+    border-radius: 9px;
+}
+
+.row .row1{
+padding: 0px;
+background-color: azure;
+} 
+
+
+
+/* 
+.m-w-30{
+    max-width: 30vw;
+} */
